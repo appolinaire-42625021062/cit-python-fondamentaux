@@ -1,66 +1,76 @@
-# Python Fondamentaux – Travaux pratiques
+# Python – Fondamentaux
 
-## Présentation
+Bienvenue dans mon dépôt GitHub consacré à l'apprentissage des fondamentaux du langage Python.
 
-Bienvenue dans mon dépôt consacré au module **Python Fondamentaux**.  
-Ce projet regroupe mes travaux pratiques et exercices réalisés dans le cadre de ma formation en informatique. Il me permet de mettre en pratique les concepts fondamentaux de Python et de suivre ma progression en programmation.
+Ce projet regroupe les travaux pratiques réalisés dans le cadre de ma formation en programmation Python. Il présente progressivement les notions étudiées à travers des exercices pratiques et des exemples concrets.
 
-## Contenu du dépôt
+## Objectifs du projet
 
-- **Chapitre 1 :** Conversion de devises GNF/USD.
-- **Chapitre 2 :** Gestion de stock de produits.
-- **Chapitre 3 :** Gestion des transactions Mobile Money avec la programmation orientée objet et les fichiers CSV.
+- Maîtriser les bases de la programmation Python.
+- Comprendre les structures de contrôle et les fonctions.
+- Manipuler les dictionnaires et les structures de données.
+- Découvrir la programmation orientée objet.
+- Apprendre à manipuler les fichiers CSV.
+- Développer de bonnes pratiques de programmation.
 
-Chaque chapitre contient un notebook Jupyter présentant le code, les exercices et les résultats d'exécution.
+## Organisation du dépôt
 
-## Environnement de travail
+Le dépôt contient trois fichiers Python correspondant aux travaux pratiques des trois premiers chapitres :
 
-- **Langage :** Python 3
-- **Environnement de développement :** Google Colab
-- **Format des fichiers :** Jupyter Notebook (`.ipynb`)
-- **Gestion de versions :** Git et GitHub
+| Fichier | Contenu |
+|---|---|
+| `chapitre_1.py` | Conversion de devises GNF/USD |
+| `chapitre_2.py` | Gestion de stock de produits |
+| `chapitre_3.py` | Gestion des transactions Mobile Money avec les fichiers CSV et la programmation orientée objet |
 
-## Objectifs pédagogiques
+## Environnement de développement
 
-- Maîtriser les variables, les conditions et les boucles.
-- Utiliser les fonctions et les structures de données.
-- Comprendre la programmation orientée objet.
-- Manipuler les fichiers CSV.
-- Adopter les bonnes pratiques de programmation, notamment PEP 8.
+Les travaux ont été réalisés avec :
+
+- **Langage :** Python
+- **Éditeur de code :** Visual Studio Code
+- **Versionnement et hébergement :** Git et GitHub
+
+## Exécution des programmes
+
+Pour exécuter un fichier Python :
+
+1. Cloner ou télécharger le dépôt GitHub.
+2. Ouvrir le dossier du projet dans Visual Studio Code.
+3. Ouvrir le terminal intégré.
+4. Exécuter le fichier souhaité avec la commande Python.
+
+Exemple :
+
+```bash
+python chapitre_1.py
+```
+
+Pour les autres travaux pratiques :
+
+```bash
+python chapitre_2.py
+python chapitre_3.py
+```
+
+**Remarque :** Python doit être installé et accessible depuis le terminal.
+
+## Compétences mises en pratique
+
+- Variables et types de données.
+- Conditions et boucles.
+- Fonctions.
+- Dictionnaires et manipulation des données.
+- Programmation orientée objet.
+- Héritage et polymorphisme.
+- Lecture et écriture de fichiers CSV.
+
+## Auteur
+
+**Appolinaire HABA**
+
+Étudiant en Génie informatique, intéressé par le développement logiciel, l'intelligence artificielle et l'entrepreneuriat technologique.
 
 ---
 
-**Auteur :** Appolinaire HABA  
-**Projet :** Module Python Fondamentaux
-## Présentation
-
-Bienvenue dans mon dépôt consacré au module **Python Fondamentaux**.  
-Ce projet regroupe mes travaux pratiques et exercices réalisés dans le cadre de ma formation en informatique. Il me permet de mettre en pratique les concepts fondamentaux de Python et de suivre ma progression en programmation.
-
-## Contenu du dépôt
-
-- **Chapitre 1 :** Conversion de devises GNF/USD.
-- **Chapitre 2 :** Gestion de stock de produits.
-- **Chapitre 3 :** Gestion des transactions Mobile Money avec la programmation orientée objet et les fichiers CSV.
-
-Chaque chapitre contient un notebook Jupyter présentant le code, les exercices et les résultats d'exécution.
-
-## Environnement de travail
-
-- **Langage :** Python 3
-- **Environnement de développement :** Google Colab
-- **Format des fichiers :** Jupyter Notebook (`.ipynb`)
-- **Gestion de versions :** Git et GitHub
-
-## Objectifs pédagogiques
-
-- Maîtriser les variables, les conditions et les boucles.
-- Utiliser les fonctions et les structures de données.
-- Comprendre la programmation orientée objet.
-- Manipuler les fichiers CSV.
-- Adopter les bonnes pratiques de programmation, notamment PEP 8.
-
----
-
-**Auteur :** Appolinaire HABA  
-**Projet :** Module Python Fondamentaux
+Ce dépôt sera enrichi progressivement au fil de mon apprentissage et de la réalisation de nouveaux projets Python.
